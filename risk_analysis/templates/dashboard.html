@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>风控系统 - 控制台</title>
+    <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <h2>🏦 流水风控分析系统</h2>
+        </div>
+        <div class="header-right">
+            <span id="username"></span>
+            <button onclick="logout()">退出</button>
+        </div>
+    </header>
+    <div class="layout">
+        <nav class="sidebar">
+            <a href="/dashboard.html" class="active">📊 控制台</a>
+            <a href="/report.html">📋 报告记录</a>
+        </nav>
+        <main>
+            <div class="stats-row" id="stats"></div>
+            <div class="upload-section">
+                <h3>上传流水文件</h3>
+                <form id="uploadForm">
+                    <input type="file" id="fileInput" accept=".csv,.xls,.xlsx" required>
+                    <button type="submit" class="btn-primary">上传并分析</button>
+                </form>
+                <div id="uploadResult"></div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

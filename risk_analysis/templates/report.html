@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>风控系统 - 报告</title>
+    <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <h2>🏦 流水风控分析系统</h2>
+        </div>
+        <div class="header-right">
+            <a href="/dashboard.html" class="btn-secondary">返回控制台</a>
+            <button onclick="logout()">退出</button>
+        </div>
+    </header>
+    <div class="layout">
+        <nav class="sidebar">
+            <a href="/dashboard.html">📊 控制台</a>
+            <a href="/report.html" class="active">📋 报告记录</a>
+        </nav>
+        <main>
+            <h3>分析报告列表</h3>
+            <div id="reportList"></div>
+        </main>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
